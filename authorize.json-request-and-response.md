@@ -28,7 +28,7 @@ Possible (alternative) query string
 * _**shash**_ - new session id returned
 
 ### JSON_BAD response
-JSON_BAD response format and description of error codes 
+[JSON_BAD response format and description of error codes](https://github.com/iLya2IK/wcwebcamserver/wiki/JSON_BAD-response-format-and-description-of-error-codes) 
 
 ## Example
 ```
