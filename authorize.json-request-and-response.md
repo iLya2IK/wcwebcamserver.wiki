@@ -16,7 +16,7 @@ Possible (alternative) query string
 
 * _**name**_ - the name of user's account (required)
 * _**pass**_ - the password for user's account (required)
-* _**device**_ - device name - a unique value within one account to identify the purpose and source of the message - usually the device's mac address (required)
+* _**device**_ - device name - a unique value within one account to identify the target and source of the message - usually the device's mac address (required)
 
 ## Response
 
