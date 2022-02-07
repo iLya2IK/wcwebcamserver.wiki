@@ -5,7 +5,7 @@ Data exchange between devices is carried out according to the HTTP/2 protocol us
  
 The following requests are allowed
 
-* authorize.json
+* [authorize.json](https://github.com/iLya2IK/wcwebcamserver/wiki/authorize.json-request-and-response)
 * addRecord.json
 * addMsgs.json         
 * getRecordMeta.json
