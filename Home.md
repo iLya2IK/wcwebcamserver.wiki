@@ -7,12 +7,12 @@ The following requests are allowed
 
 * [authorize.json](https://github.com/iLya2IK/wcwebcamserver/wiki/authorize.json-request-and-response)
 * addRecord.json
-* addMsgs.json         
+* [addMsgs.json](https://github.com/iLya2IK/wcwebcamserver/wiki/addMsgs.json-request-and-response-format)        
 * getRecordMeta.json
 * getRecordData.json   
 * getRecordCount.json
 * deleteRecords.json
-* getMsgs.json     
+* [getMsgs.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getMsgs.json-request-and-response) 
 * getDevicesOnline.json
 * getConfig.json  
 * setConfig.json
