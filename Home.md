@@ -1,7 +1,7 @@
 the page is under construction
 
 # JSON sub-protocol description
-Data exchange between devices is carried out according to the HTTP/2 protocol using the POST method. The contents of requests and responses are JSON objects. Both methods of passing parameters from the client to the server are available - as a URL string after the "?" (where it is possible or necessary) or/and in the content of the request as a string describing the JSON object. The server always responds with a JSON object in the content of the response (excluding the "getRecordData.json" request).
+Data exchange between devices is carried out according to the HTTP/2 protocol using the POST method. The contents of requests and responses are JSON objects. Both methods of passing parameters from the client to the server are available - as a URL string after the "?" (where it is possible or necessary) or/and in the content of the request as a string describing the JSON object. The server always responds with a JSON object in the content of the response (excluding the [getRecordData.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordData.json-request-and-response) request).
  
 The following requests are allowed
 
@@ -17,3 +17,5 @@ The following requests are allowed
 * [getConfig.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getConfig.json-request-and-response)   
 * [setConfig.json](https://github.com/iLya2IK/wcwebcamserver/wiki/setConfig.json-request-and-response) 
 * [heartBit.json](https://github.com/iLya2IK/wcwebcamserver/wiki/heartBit.json-request-and-response) 
+
+[Example of protocol application and possible message format for a client-server application](https://github.com/iLya2IK/webcamdevice)
