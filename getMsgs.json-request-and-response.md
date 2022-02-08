@@ -16,7 +16,7 @@ Possible (alternative) query string
 ### Parameters
 
 * _**shash**_ - session id (required)
-* _**stamp**_ - the timestamp of the last received message, otherwise all messages will be resent from the last [sync message](https://github.com/iLya2IK/wcwebcamserver/wiki/addMsgs.json-request-and-response-format#sync-message) (optional)
+* _**stamp**_ - the timestamp of the last received message. The server will send all messages that arrived later (not include) than the given timestamp, otherwise all messages will be resent from the last [sync message](https://github.com/iLya2IK/wcwebcamserver/wiki/addMsgs.json-request-and-response-format#sync-message) (optional)
 
 ## Response
 
