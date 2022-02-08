@@ -8,8 +8,8 @@ The following requests are allowed
 * [authorize.json](https://github.com/iLya2IK/wcwebcamserver/wiki/authorize.json-request-and-response)
 * addRecord.json
 * [addMsgs.json](https://github.com/iLya2IK/wcwebcamserver/wiki/addMsgs.json-request-and-response-format)
-* [getRecordMeta.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordMeta.json-request-and-response-format)
-* [getRecordData.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordData.json-request-and-response-format)
+* [getRecordMeta.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordMeta.json-request-and-response)
+* [getRecordData.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordData.json-request-and-response)
 * [getRecordCount.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordCount.json-request-and-response)
 * deleteRecords.json
 * [getMsgs.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getMsgs.json-request-and-response) 
