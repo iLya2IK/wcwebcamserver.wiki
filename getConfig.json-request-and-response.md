@@ -11,7 +11,7 @@ The JSON object
 ```
 
 Possible (alternative) query string
-`https://localhost/getConfig.json?shash=string
+`https://localhost/getConfig.json?shash=string`
 
 ### Parameters
 
