@@ -9,13 +9,13 @@ The JSON object
 variant 1
 
 ```json
-{"shash":":string:", "msg":":string:", "target":":string:", "params":object}
+{"shash":":string:", "msg":":string:", "target":":string:", "params":{...}}
 ```
 
 variant 2
 
 ```json
-{"shash":":string:", "msgs":[{"msg":":string:", "target":":string:", "params":object},...]}
+{"shash":":string:", "msgs":[{"msg":":string:", "target":":string:", "params":{...}},...]}
 ```
 
 Possible (alternative) query string
