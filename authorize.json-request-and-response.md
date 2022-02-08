@@ -32,6 +32,6 @@ Possible (alternative) query string
 
 ## Example
 ```
-curl --http2 -k -d '{"name":"user","pass":"111","device":"user_pc"}' -X POST https://localhost:8080/authorize.json
+> curl --http2 -k -d '{"name":"user","pass":"111","device":"user_pc"}' -X POST https://localhost:8080/authorize.json
 {"shash":"ra5PNJRgzrqpwbfw8JvHIkWuxJE=","result":"OK"}
 ```
