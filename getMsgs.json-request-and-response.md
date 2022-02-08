@@ -28,7 +28,7 @@ Possible (alternative) query string
 
 * _**msgs**_ - the array of messages received
 * _**msg**_ - the name of the message inside the internal logic of your client-server application
-* _**target**_  - message emitter device name.
+* _**device**_  - message emitter device name.
 * _**params**_  - message parameters inside the internal logic of your client-server application
 * _**stamp**_  - the timestamp of the message. The timestamp is in a format determined by the server and may not match the client's local settings.
 
