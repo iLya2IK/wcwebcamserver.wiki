@@ -23,7 +23,7 @@ Possible (alternative) query string
 ### JSON_OK response
 
 ```json
-{"msgs":["msg":":string:","device":":string:","params":object,"stamp":":string:",...],"result":"OK"}
+{"msgs":["msg":":string:","device":":string:","stamp":":string:","params":object,...],"result":"OK"}
 ```
 
 * _**msgs**_ - the array of messages received
