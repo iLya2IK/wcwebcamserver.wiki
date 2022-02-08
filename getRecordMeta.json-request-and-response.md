@@ -16,7 +16,7 @@ Possible (alternative) query string
 ### Parameters
 
 * _**shash**_ - session id (required)
-* _**rid**_ - the id of a media record (required). Value can be obtained with [getRecordCount.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordCount.json-request-and-response#sync-message) request
+* _**rid**_ - the id of a media record (required). Value can be obtained with [getRecordCount.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordCount.json-request-and-response) request
 
 ## Response
 
