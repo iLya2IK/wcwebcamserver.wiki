@@ -13,9 +13,14 @@ The following requests are allowed
 * [getRecordCount.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordCount.json-request-and-response)
 * [deleteRecords.json](https://github.com/iLya2IK/wcwebcamserver/wiki/deleteRecords.json-request-and-response)
 * [getMsgs.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getMsgs.json-request-and-response) 
+* [getMsgsAndSync.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getMsgsAndSync.json-request-and-response) 
 * [getDevicesOnline.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getDevicesOnline.json-request-and-response) 
 * [getConfig.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getConfig.json-request-and-response)   
 * [setConfig.json](https://github.com/iLya2IK/wcwebcamserver/wiki/setConfig.json-request-and-response) 
 * [heartBit.json](https://github.com/iLya2IK/wcwebcamserver/wiki/heartBit.json-request-and-response) 
+
+Streaming
+* [output.raw](https://github.com/iLya2IK/wcwebcamserver/wiki/output.json-request-and-response) 
+* [input.raw](https://github.com/iLya2IK/wcwebcamserver/wiki/input.json-request-and-response) 
 
 [Example of protocol application and possible message format for a client-server application](https://github.com/iLya2IK/webcamdevice)
