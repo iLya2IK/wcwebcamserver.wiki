@@ -29,4 +29,7 @@
 12 - MALFORMED_REQUEST     - client sends malformed request (some 
                              required parameters are missing or 
                              malformed) 
+13 - NO_CHANNEL            - the requested stream does not exist
+14 - ERRORED_STREAM        - the stream has errors
+15 - NO_SUCH_DEVICE        - device is not founded
 ```
