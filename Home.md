@@ -20,7 +20,7 @@ The following requests are allowed
 * [heartBit.json](https://github.com/iLya2IK/wcwebcamserver/wiki/heartBit.json-request-and-response) 
 
 Streaming
-* [output.raw](https://github.com/iLya2IK/wcwebcamserver/wiki/output.json-request-and-response) 
-* [input.raw](https://github.com/iLya2IK/wcwebcamserver/wiki/input.json-request-and-response) 
+* [output.raw](https://github.com/iLya2IK/wcwebcamserver/wiki/output.raw-request-and-response) 
+* [input.raw](https://github.com/iLya2IK/wcwebcamserver/wiki/input.raw-request-and-response) 
 
 [Example of protocol application and possible message format for a client-server application](https://github.com/iLya2IK/webcamdevice)
