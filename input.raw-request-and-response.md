@@ -16,7 +16,7 @@ Query string
 
 ### JSON_OK response
 
-Server open the data stream from selected device. The description of data stream format you ca find [here](https://github.com/iLya2IK/wcwebcamserver/wiki/Data-stream-format)
+Server open the data stream from selected device. The description of data stream format you can find [here](https://github.com/iLya2IK/wcwebcamserver/wiki/Data-stream-format)
 
 ## Example
 ```
