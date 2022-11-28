@@ -1,10 +1,12 @@
-## JSON_BAD message format
-```json
+JSON_BAD message format {#JSON_BAD}
+======================
+
+~~~~~~~~~~~~~{.java}
 {"result":"BAD","code":integer}
-```
+~~~~~~~~~~~~~
 * _**code**_ - value of error code returned by server
 
-### Possible error codes
+<h3>Possible error codes</h3>
 ```
 0 - NO_ERROR               - no error detected
 1 - UNSPECIFIED            - unspecified error, can be used inside 

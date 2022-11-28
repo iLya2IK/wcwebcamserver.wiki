@@ -1,7 +1,7 @@
-# A set of current REST Web Camera Server configurations
+A set of current REST Web Camera Server configurations {#ServerConfig}
+==========
 
 <table>
-<thead>
   <tr>
     <th>kind</th>
     <th>description</th>
@@ -9,8 +9,6 @@
     <th>maximum</th>
     <th>default</th>
   </tr>
-</thead>
-<tbody>
   <tr>
     <td>1</td>
     <td>old records timeout (days)</td>
@@ -39,5 +37,4 @@
     <td>200</td>
     <td>50</td>
   </tr>
-</tbody>
 </table>

@@ -1,27 +1,29 @@
-# addMsgs.json
+addMsgs.json {#addMsgs}
+===============
 
 Send messages to the server.
 
-## Request
+Request
+--------
 
 The JSON object
 
 variant 1
 
-```json
+~~~~~~~~~~~~~{.java}
 {"shash":":string:", "msg":":string:", "target":":string:", "params":{...}}
-```
+~~~~~~~~~~~~~
 
 variant 2
 
-```json
+~~~~~~~~~~~~~{.java}
 {"shash":":string:", "msgs":[{"msg":":string:", "target":":string:", "params":{...}},...]}
-```
+~~~~~~~~~~~~~
 
 Possible (alternative) query string
 `https://localhost/addMsgs.json?shash=string&msg=string&device=string&target=string&params=string`
 
-### Parameters
+<h3>Parameters</h3>
 
 * _**shash**_ - session id (required)
 * _**msg**_ - the name of the message inside the internal logic of your client-server application (required)
@@ -29,26 +31,29 @@ Possible (alternative) query string
 * _**params**_ - message parameters inside the internal logic of your client-server application (optional)
 * _**msgs**_ - the array of messages to send (optional)
 
-## Response
+Response
+--------
 
-### JSON_OK response
+<h3>JSON_OK response</h3>
 
-```json
+~~~~~~~~~~~~~{.java}
 {"result":"OK"}
-```
+~~~~~~~~~~~~~
 
-### JSON_BAD response
-[JSON_BAD response format and description of error codes](https://github.com/iLya2IK/wcwebcamserver/wiki/JSON_BAD-response-format-and-description-of-error-codes) 
+<h3>JSON_BAD response</h3>
+[JSON_BAD response format and description of error codes](\ref JSON_BAD) 
 
-## Sync message
+Sync message
+--------
 
 After receiving messages from the server, the client application must send a synchronization message, otherwise the messages will be resent by the server.
 The format of sync message is
-```json
+~~~~~~~~~~~~~{.java}
 {"shash":":string:", "msg":"sync"}
-```
+~~~~~~~~~~~~~
 
-## Example
+Example
+--------
 ```
 > curl --http2 -k -d '{"shash":"ra5PNJRgzrqpwbfw8JvHIkWuxJE=","msg":"obey","params":{"please":1}}' -X POST https://localhost:8080/addMsgs.json
 {"result":"OK"}

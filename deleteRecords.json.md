@@ -1,45 +1,46 @@
-# deleteRecords.json
+deleteRecords.json {#deleteRecords}
+==========
 
 Delete specified media records from server.
 
-## Request
+Request
+------------
 
 The JSON object
 
-```json
+~~~~~~~~~~~~~{.java}
 {"shash":":string:", "records":[integer_array]}
-```
+~~~~~~~~~~~~~
 
 Possible (alternative) query string
 `https://localhost/getRecordData.json?shash=string&records=%5Binteger_array%5D`
 
-### Parameters
+<h3>Parameters</h3>
 
 * _**shash**_ - session id (required)
-* _**records**_ - an array of integers, each element of which is a media record ID (required). Media record Ids can be obtained using [getRecordCount.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordCount.json-request-and-response) request. if the array contains a negative number, the server in addition will delete all records that have a timestamp older than the oldest record passed with the request. 
+* _**records**_ - an array of integers, each element of which is a media record ID (required). Media record Ids can be obtained using [getRecordCount.json](\ref getRecordCount) request. if the array contains a negative number, the server in addition will delete all records that have a timestamp older than the oldest record passed with the request. 
 
-## Response
+Response
+------------
 
-### JSON_OK response
+<h3>JSON_OK response</h3>
 
-```json
+~~~~~~~~~~~~~{.java}
 {"result":"OK"}
-```
+~~~~~~~~~~~~~
 
-### JSON_BAD response
-[JSON_BAD response format and description of error codes](https://github.com/iLya2IK/wcwebcamserver/wiki/JSON_BAD-response-format-and-description-of-error-codes) 
+<h3>JSON_BAD response</h3>
+[JSON_BAD response format and description of error codes](\ref JSON_BAD) 
 
-## Example
+Example
+------------
 The following records exist on the server:
 
 <table>
-<thead>
   <tr>
     <th>rid<br></th>
     <th>stamp</th>
   </tr>
-</thead>
-<tbody>
   <tr>
     <td>30</td>
     <td>2022-02-07 12:29:32</td>
@@ -64,7 +65,6 @@ The following records exist on the server:
     <td>42</td>
     <td>2022-02-07 14:30:00</td>
   </tr>
-</tbody>
 </table>
 
 ```
@@ -75,13 +75,10 @@ The following records exist on the server:
 After the request, the following records remained on the server:
 
 <table>
-<thead>
   <tr>
     <th>rid<br></th>
     <th>stamp</th>
   </tr>
-</thead>
-<tbody>
   <tr>
     <td>30</td>
     <td>2022-02-07 12:29:32</td>
@@ -102,7 +99,6 @@ After the request, the following records remained on the server:
     <td>42</td>
     <td>2022-02-07 14:30:00</td>
   </tr>
-</tbody>
 </table>
 
 ```
@@ -113,13 +109,10 @@ After the request, the following records remained on the server:
 After the last request, the following records remained on the server:
 
 <table>
-<thead>
   <tr>
     <th>rid<br></th>
     <th>stamp</th>
   </tr>
-</thead>
-<tbody>
   <tr>
     <td>33</td>
     <td>2022-02-07 13:00:00</td>
@@ -128,5 +121,4 @@ After the last request, the following records remained on the server:
     <td>42</td>
     <td>2022-02-07 14:30:00</td>
   </tr>
-</tbody>
 </table>

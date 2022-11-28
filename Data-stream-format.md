@@ -1,3 +1,7 @@
+Data stream format {#DataStreamFormat}
+=======
+
+
 A valid data stream is a sequence of frames of the following format:
 
 ```

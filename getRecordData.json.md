@@ -1,33 +1,37 @@
-# getRecordData.json
+getRecordData.json {#getRecordData}
+==========
 
 Receiving blob data for a media record from the server.
 
-## Request
+Request
+------------
 
 The JSON object
 
-```json
+~~~~~~~~~~~~~{.java}
 {"shash":":string:", "rid":integer}
-```
+~~~~~~~~~~~~~
 
 Possible (alternative) query string
 `https://localhost/getRecordData.json?shash=string&rid=integer`
 
-### Parameters
+<h3>Parameters</h3>
 
 * _**shash**_ - session id (required)
-* _**rid**_ - the id of a media record (required). Value can be obtained with [getRecordCount.json](https://github.com/iLya2IK/wcwebcamserver/wiki/getRecordCount.json-request-and-response) request
+* _**rid**_ - the id of a media record (required). Value can be obtained with [getRecordCount.json](\ref getRecordCount) request
 
-## Response
+Response
+------------
 
-### JSON_OK response
+<h3>JSON_OK response</h3>
 
 Server returns a raw blob data for selected media record.
 
-### JSON_BAD response
-[JSON_BAD response format and description of error codes](https://github.com/iLya2IK/wcwebcamserver/wiki/JSON_BAD-response-format-and-description-of-error-codes) 
+<h3>JSON_BAD response</h3>
+[JSON_BAD response format and description of error codes](\ref JSON_BAD) 
 
-## Example
+Example
+------------
 ```
 > curl --http2 -k -d '{"shash":"ra5PNJRgzrqpwbfw8JvHIkWuxJE=","rid":34}' -X POST https://localhost:8080/getRecordData.json -o out.jpg
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
